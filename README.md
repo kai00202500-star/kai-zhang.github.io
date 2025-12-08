@@ -1,2 +1,2 @@
-# Kai Home Page.github.io
-
+# kai-homepage.github.io
+my math notes
