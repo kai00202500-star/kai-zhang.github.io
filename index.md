@@ -1,7 +1,7 @@
 # Kai Zhang
 
 ## About Me
-I am a first-year mathematics student at Warwick University.
+I am a second-year mathematics student at Warwick University.
 My primary interest is topology.
 
 ## Contact
